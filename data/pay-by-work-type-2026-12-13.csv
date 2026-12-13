@@ -1,0 +1,13 @@
+kind_of_work,median_usd_per_hour,typical_low_usd,typical_high_usd,open_roles,rate_samples,platforms
+Red-Teaming & AI Safety,85,45,150,57,38,9
+"Law, Medicine & Finance",80,55,170,2245,1555,37
+Research Studies & Surveys,80,40,195,122,12,7
+Coding & Software Evaluation,70,35,140,360,239,16
+Writing & Content,70,45,120,43,22,5
+Agentic Tasks & RL Environments,65,50,125,148,112,16
+AI Evaluation & Rating (RLHF),45,25,120,182,121,21
+Math & STEM,40,35,150,288,244,18
+Data Annotation & Labeling,30,16,100,220,99,16
+Multilingual & Localization,30,20,65,867,559,20
+"Transcription, Audio & Speech",30,20,150,726,415,22
+Robotics & Physical-AI Data,14,11,40,84,25,8
